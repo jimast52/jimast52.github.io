@@ -67,6 +67,13 @@
 #client-checklist .client-check-output { margin: 12px 0 0; padding-left: 12px; border-left: 2px solid var(--accent); font-size: 14px; }
 #client-checklist .client-check-output strong { margin-right: 8px; color: var(--accent); }
 @media (max-width: 640px) { #client-checklist .client-checks { grid-template-columns: minmax(0,1fr); } }
+</style><style>
+#client-pitch { margin-top: 28px; scroll-margin-top: 112px; }
+#client-pitch h3 { margin: 0 0 10px; }
+#client-pitch blockquote { margin: 0; padding: 10px 14px; border-left: 3px solid var(--accent); background: var(--panel); color: var(--text); font-size: 15px; }
+#client-pitch .client-checks li:last-child { grid-column: auto; }
+#client-pitch .pitch-label { color: var(--accent); font-size: 12px; }
+#client-pitch h4 { margin: 0; font-size: 16px; }
 </style></head><body><header><a class="brand" href="#home">JK<span>.</span></a><nav><a href="#about">About</a><a href="#cases">Case Study</a><a href="#client-checklist">수주 전 점검</a><a href="#da-management">DA 소재 운영</a><a href="#creative-expansion">소재 확장 사례</a><a href="#creatives">유아용품</a><a href="#seasonal-appliances">시즌 가전</a><a href="#operations">운영 현황</a><a href="#insights">Insights</a><a href="#contact">Contact</a></nav></header><main><section id="home" class="hero"><p class="eyebrow">PERFORMANCE MARKETING / PORTFOLIO</p><h1>데이터로 판단하고,<br><span>전략으로 성과를 만듭니다.</span></h1><p>권지만 | JIMAN KWON<br>검색광고부터 디스플레이까지, 상품과 키워드 단위의 성과를 분석하고 다음 운영 방향을 설계합니다.</p><a class="button" href="#operations">운영 현황 보기 ↗</a><div class="grid"><article><strong>7년</strong><p>마케팅 경력</p></article><article><strong>SA / DA</strong><p>검색 · 디스플레이</p></article><article><strong>Weekly</strong><p>성과 분석 및 운영 판단</p></article></div></section><section id="about"><p class="eyebrow">01 / ABOUT</p><h2>성과의 원인을 찾는 마케터</h2><div class="grid"><article><h3>현재</h3><p>네이버 공식 광고대행사 · 퍼포먼스 마케팅</p><p>광고주 영업 및 운영, 상품별 성과 분석, 주간 리포트</p></article><article><h3>매체 및 도구</h3><p>네이버 쇼핑검색 · GFA · 오늘의집 · G마켓</p><p>Excel · 광고 관리자 · AI 분석 도구</p></article></div></section><section id="cases"><p class="eyebrow">02 / CASE STUDY</p><h2>문제에서 결과까지</h2><p class="notice">아래는 구성 예시이며 실제 성과가 아닙니다.</p><div class="grid"><article><h3>리빙 A사 · 예산 재배분</h3><p>문제 — 전환 없는 상품에 비용 집중</p><p>분석 — 상품별 ROAS 및 비용 비중 비교</p><p>조치 — 비효율 상품 예산 회수 및 재배분</p><p>가상 결과 — ROAS 200% → 300%</p></article><article><h3>뷰티 B사 · 검색 구조 개선</h3><p>문제 — 유입 대비 구매 부족</p><p>분석 — 검색 의도와 전환율 비교</p><p>조치 — 구매 의도 중심 키워드 재구성</p><p>가상 결과 — 전환 지수 100 → 125</p></article></div></section>
 <section id="client-checklist">
   <h2>광고주 수주 전 체크리스트</h2>
@@ -79,6 +86,16 @@
     <li><span class="client-check-icon" aria-hidden="true">✓</span><div><h3>첫 테스트 설계</h3><p>고객이 원하는 혜택과 상품의 차별점을 묶어 먼저 시험할 타깃·지면·소재를 정합니다.</p></div></li>
   </ul>
   <p class="client-check-output"><strong>첫 제안에 담는 내용</strong> 우선 집행 상품 · 테스트 지면과 소재 · 초기 예산과 판단 지표</p>
+  <div id="client-pitch">
+    <h3>첫 미팅에서 제가 강조하는 것</h3>
+    <blockquote>대표님, 먼저 고객이 어느 단계에서 멈추는지 보겠습니다. 기존 예산 안에서 가장 먼저 바꿔볼 것과, 테스트 후 예산을 조정할 기준까지 같이 말씀드리겠습니다.</blockquote>
+    <ul class="client-checks" role="list">
+      <li><span class="client-check-icon" aria-hidden="true">✓</span><div><p class="pitch-label">프로모션</p><h4>지금 구매할 이유를 만듭니다</h4><p>시즌과 고객 상황에 맞춰 혜택을 제안합니다. 무료배송이나 세트 구성도 마진과 재고를 보고 비교합니다.</p></div></li>
+      <li><span class="client-check-icon" aria-hidden="true">✓</span><div><p class="pitch-label">성과 진단</p><h4>유입부터 결제까지 봅니다</h4><p>노출·클릭·구매를 나눠 보고, 유입이 구매로 이어지지 않으면 상세페이지 첫 화면과 리뷰, 결제 이탈을 확인합니다.</p></div></li>
+      <li><span class="client-check-icon" aria-hidden="true">✓</span><div><p class="pitch-label">광고 카피</p><h4>고객이 겪는 장면부터 보여드립니다</h4><p>‘한 손 폴딩’이라면 아이를 안은 채 유모차를 접어야 하는 순간부터 보여줍니다. 기능이 필요한 이유를 첫 문장에 담습니다.</p></div></li>
+      <li><span class="client-check-icon" aria-hidden="true">✓</span><div><p class="pitch-label">구매 이후</p><h4>다음 구매까지 설계합니다</h4><p>소모품은 사용 주기에 맞춰 재구매를, 내구재는 함께 쓰는 상품의 추가 구매를 제안합니다.</p></div></li>
+    </ul>
+  </div>
 </section>
 <section id="da-management">
   <p class="eyebrow">DISPLAY ADVERTISING</p>
