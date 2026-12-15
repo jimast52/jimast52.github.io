@@ -31,6 +31,32 @@
   .baby-case-layout { grid-template-columns: minmax(0, 1fr); }
   .baby-case-layout figure { width: min(100%, 320px); }
 }
+</style><style>
+#banner-risk { scroll-margin-top: 112px; }
+.banner-risk h4 { margin: 22px 0 10px; }
+.risk-flow { list-style: none; display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 16px; padding: 0; margin: 18px 0; }
+.risk-flow li { position: relative; background: var(--panel); border: 1px solid var(--line); border-top: 3px solid var(--accent); border-radius: 10px; padding: 10px 12px; }
+.risk-flow li:not(:last-child)::after { content: "›"; position: absolute; right: -14px; top: 50%; transform: translateY(-50%); color: var(--accent); font-size: 20px; }
+.risk-flow strong, .risk-flow span { display: block; }
+.risk-flow span { color: var(--muted); font-size: 13px; }
+.risk-checks { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,205px),1fr)); gap: 10px; }
+.risk-checks article { padding: 14px; }
+.risk-checks h5 { margin: 0; font-size: 16px; }
+.risk-checks p { margin: 8px 0 0; font-size: 13px; }
+.risk-checks .risk-signal, .risk-action b { color: var(--accent); }
+.risk-action { border-top: 1px solid var(--line); padding-top: 8px; }
+.risk-example { display: grid; grid-template-columns: 150px minmax(0,1fr); align-items: center; gap: 16px; margin-top: 16px; padding: 14px; background: var(--panel); border: 1px solid var(--line); border-radius: 12px; }
+.risk-example img { display: block; width: 100%; height: auto; border-radius: 8px; }
+.risk-example h4 { margin: 0; }
+.risk-example p, .risk-preflight p { margin: 6px 0 0; font-size: 14px; }
+.risk-preflight { margin-top: 14px; }
+.risk-preflight summary { cursor: pointer; color: var(--accent); }
+@media (max-width: 680px) {
+  .risk-flow { grid-template-columns: minmax(0,1fr); }
+  .risk-flow li:not(:last-child)::after { content: "↓"; left: 14px; right: auto; top: auto; bottom: -23px; transform: none; }
+  .risk-example { grid-template-columns: 1fr; }
+  .risk-example img { width: min(100%,150px); }
+}
 </style></head><body><header><a class="brand" href="#home">JK<span>.</span></a><nav><a href="#about">About</a><a href="#cases">Case Study</a><a href="#da-management">DA 소재 운영</a><a href="#creative-expansion">소재 확장 사례</a><a href="#creatives">유아용품</a><a href="#seasonal-appliances">시즌 가전</a><a href="#operations">운영 현황</a><a href="#insights">Insights</a><a href="#contact">Contact</a></nav></header><main><section id="home" class="hero"><p class="eyebrow">PERFORMANCE MARKETING / PORTFOLIO</p><h1>데이터로 판단하고,<br><span>전략으로 성과를 만듭니다.</span></h1><p>권지만 | JIMAN KWON<br>검색광고부터 디스플레이까지, 상품과 키워드 단위의 성과를 분석하고 다음 운영 방향을 설계합니다.</p><a class="button" href="#operations">운영 현황 보기 ↗</a><div class="grid"><article><strong>7년</strong><p>마케팅 경력</p></article><article><strong>SA / DA</strong><p>검색 · 디스플레이</p></article><article><strong>Weekly</strong><p>성과 분석 및 운영 판단</p></article></div></section><section id="about"><p class="eyebrow">01 / ABOUT</p><h2>성과의 원인을 찾는 마케터</h2><div class="grid"><article><h3>현재</h3><p>네이버 공식 광고대행사 · 퍼포먼스 마케팅</p><p>광고주 영업 및 운영, 상품별 성과 분석, 주간 리포트</p></article><article><h3>매체 및 도구</h3><p>네이버 쇼핑검색 · GFA · 오늘의집 · G마켓</p><p>Excel · 광고 관리자 · AI 분석 도구</p></article></div></section><section id="cases"><p class="eyebrow">02 / CASE STUDY</p><h2>문제에서 결과까지</h2><p class="notice">아래는 구성 예시이며 실제 성과가 아닙니다.</p><div class="grid"><article><h3>리빙 A사 · 예산 재배분</h3><p>문제 — 전환 없는 상품에 비용 집중</p><p>분석 — 상품별 ROAS 및 비용 비중 비교</p><p>조치 — 비효율 상품 예산 회수 및 재배분</p><p>가상 결과 — ROAS 200% → 300%</p></article><article><h3>뷰티 B사 · 검색 구조 개선</h3><p>문제 — 유입 대비 구매 부족</p><p>분석 — 검색 의도와 전환율 비교</p><p>조치 — 구매 의도 중심 키워드 재구성</p><p>가상 결과 — 전환 지수 100 → 125</p></article></div></section>
 <section id="da-management">
   <p class="eyebrow">DISPLAY ADVERTISING</p>
@@ -77,14 +103,32 @@
     <li><b>테스트 기록</b><span>타깃·변경 요소·결과·다음 조치 기록</span></li>
   </ul>
 
-  <h3 class="da-heading">이상 신호가 보이면</h3>
-  <dl class="da-risks">
-    <div><dt>빈도 ↑ · CTR ↓</dt><dd>타깃·지면별 빈도 확인 → 반복 노출 소재 교체</dd></div>
-    <div><dt>클릭 유지 · 구매율 ↓</dt><dd>혜택과 랜딩 일치 여부 → 결제까지 이탈 구간 확인</dd></div>
-    <div><dt>리타겟팅 편중</dt><dd>신규 유입 예산 확보 → 타깃 중복·구매자 제외 확인</dd></div>
-    <div><dt>전환 표본 부족</dt><dd>노출·클릭·구매 건수와 집행 조건 확인 → 예산 판단 보류</dd></div>
-    <div><dt>품절·행사 종료·소재 검수</dt><dd>재고·기간·문구 근거 확인 → 종료 예약 및 상시 소재 교체</dd></div>
-  </dl>
+  <div id="banner-risk" class="banner-risk">
+    <h3 class="da-heading">배너 광고 리스크 관리</h3>
+    <p>성과가 흔들리면 노출·클릭·구매 중 어디서 먼저 변화가 생겼는지 확인하고, 원인에 맞춰 조치합니다.</p>
+    <ol class="risk-flow" aria-label="배너 광고 리스크 대응 순서">
+      <li><strong>이상 신호 포착</strong><span>클릭률 · 구매율 · 구매당 비용</span></li>
+      <li><strong>원인 좁히기</strong><span>지면 · 타깃 · 변경 이력 비교</span></li>
+      <li><strong>한 가지씩 조치</strong><span>소재 · 상세페이지 · 예산</span></li>
+      <li><strong>효율 재확인</strong><span>유지 · 조정 · 이전 설정 복귀</span></li>
+    </ol>
+    <h4>신호별 점검과 대응</h4>
+    <div class="risk-checks">
+      <article><h5>소재 피로도</h5><p class="risk-signal">노출 빈도 ↑ · 클릭률 ↓</p><p>같은 소재의 운영 기간과 타깃·지면별 빈도를 확인합니다.</p><p class="risk-action"><b>조치</b> 피로도가 의심되는 구간에서 카피나 제품 컷을 하나씩 교체합니다.</p></article>
+      <article><h5>경쟁 증가</h5><p class="risk-signal">클릭당 비용 ↑ · 클릭률 유지</p><p>노출 1,000회당 비용(CPM)과 동기간 경쟁사 행사·지면별 비용을 비교합니다.</p><p class="risk-action"><b>조치</b> 비용 상승이 집중된 지면을 찾아 예산 배분을 조정합니다.</p></article>
+      <article><h5>상세페이지·결제</h5><p class="risk-signal">클릭 유지 · 구매 전환율 ↓</p><p>광고와 판매 혜택이 일치하는지 확인하고, 로딩·구매 버튼·결제 중 이탈 구간을 찾습니다.</p><p class="risk-action"><b>조치</b> 품절이나 결제 오류는 먼저 해결하고, 그 외에는 이탈이 큰 구간부터 개선합니다.</p></article>
+      <article><h5>시즌 수요</h5><p class="risk-signal">상품 검색량 ↓ · 유입 ↓</p><p>전주 같은 요일과 전년 동시기의 검색량, 행사 일정과 구매 의도를 함께 확인합니다.</p><p class="risk-action"><b>조치</b> 현재 수요에 맞는 사용 장면이나 시즌 혜택을 테스트합니다.</p></article>
+      <article><h5>예산 변경</h5><p class="risk-signal">증액 직후 · 구매당 비용 ↑</p><p>증액 시점과 타깃·지면별 소진 변화를 비교합니다.</p><p class="risk-action"><b>조치</b> 효율 저하가 이어지면 이전 예산 수준을 검토하고, 회복 후 단계적으로 증액합니다.</p></article>
+    </div>
+    <div class="risk-example">
+      <img src="assets/seasonal-appliances/heater-restock.webp" width="1200" height="1200" loading="lazy" alt="재입고 혜택을 강조한 에어히터 배너">
+      <div><h4>적용 예시 · 에어히터 재입고 배너</h4>
+        <p>클릭은 유지되는데 구매가 줄었다면, <b>재입고·할인 문구가 상세페이지의 실제 재고·가격과 맞는지</b>부터 확인합니다. 혜택이 종료됐다면 소재를 내리고, 혜택이 유효하다면 장바구니와 결제 이탈을 확인합니다.</p>
+        <p>조치 뒤에는 비교 가능한 기간의 구매 건수와 구매당 비용을 다시 봅니다. 표본이 적으면 판단을 보류하고, 개선이 확인되면 유지합니다.</p>
+      </div>
+    </div>
+    <details class="risk-preflight"><summary>집행 전·중 추가 점검</summary><p>시작 전에 재고·혜택 기간·문구 근거를 확인하고, 행사 종료 예약과 교체용 상시 소재를 준비합니다. 신규 유입이 줄면 리타겟팅 예산 편중, 타깃 중복, 구매자 제외 조건도 확인합니다.</p></details>
+  </div>
 </section>
 <section id="creative-expansion">
   <p class="eyebrow">DA CREATIVE CASE STUDY</p>
