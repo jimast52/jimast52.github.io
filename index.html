@@ -23,6 +23,14 @@
   .da-stages li, .da-test div { padding: 12px; }
   .da-stages .da-message { font-size: 14px; }
 }
+</style><style>
+#baby-creative-case { scroll-margin-top: 108px; margin: 24px 0 32px; }
+.baby-case-layout { display: grid; grid-template-columns: minmax(0, 320px) minmax(0, 1fr); gap: 18px; align-items: start; }
+.baby-case-layout .da-risks > div { grid-template-columns: minmax(0, 1fr); }
+@media (max-width: 680px) {
+  .baby-case-layout { grid-template-columns: minmax(0, 1fr); }
+  .baby-case-layout figure { width: min(100%, 320px); }
+}
 </style></head><body><header><a class="brand" href="#home">JK<span>.</span></a><nav><a href="#about">About</a><a href="#cases">Case Study</a><a href="#da-management">DA 소재 운영</a><a href="#creative-expansion">소재 확장 사례</a><a href="#creatives">유아용품</a><a href="#seasonal-appliances">시즌 가전</a><a href="#operations">운영 현황</a><a href="#insights">Insights</a><a href="#contact">Contact</a></nav></header><main><section id="home" class="hero"><p class="eyebrow">PERFORMANCE MARKETING / PORTFOLIO</p><h1>데이터로 판단하고,<br><span>전략으로 성과를 만듭니다.</span></h1><p>권지만 | JIMAN KWON<br>검색광고부터 디스플레이까지, 상품과 키워드 단위의 성과를 분석하고 다음 운영 방향을 설계합니다.</p><a class="button" href="#operations">운영 현황 보기 ↗</a><div class="grid"><article><strong>7년</strong><p>마케팅 경력</p></article><article><strong>SA / DA</strong><p>검색 · 디스플레이</p></article><article><strong>Weekly</strong><p>성과 분석 및 운영 판단</p></article></div></section><section id="about"><p class="eyebrow">01 / ABOUT</p><h2>성과의 원인을 찾는 마케터</h2><div class="grid"><article><h3>현재</h3><p>네이버 공식 광고대행사 · 퍼포먼스 마케팅</p><p>광고주 영업 및 운영, 상품별 성과 분석, 주간 리포트</p></article><article><h3>매체 및 도구</h3><p>네이버 쇼핑검색 · GFA · 오늘의집 · G마켓</p><p>Excel · 광고 관리자 · AI 분석 도구</p></article></div></section><section id="cases"><p class="eyebrow">02 / CASE STUDY</p><h2>문제에서 결과까지</h2><p class="notice">아래는 구성 예시이며 실제 성과가 아닙니다.</p><div class="grid"><article><h3>리빙 A사 · 예산 재배분</h3><p>문제 — 전환 없는 상품에 비용 집중</p><p>분석 — 상품별 ROAS 및 비용 비중 비교</p><p>조치 — 비효율 상품 예산 회수 및 재배분</p><p>가상 결과 — ROAS 200% → 300%</p></article><article><h3>뷰티 B사 · 검색 구조 개선</h3><p>문제 — 유입 대비 구매 부족</p><p>분석 — 검색 의도와 전환율 비교</p><p>조치 — 구매 의도 중심 키워드 재구성</p><p>가상 결과 — 전환 지수 100 → 125</p></article></div></section>
 <section id="da-management">
   <p class="eyebrow">DISPLAY ADVERTISING</p>
@@ -114,6 +122,22 @@
 <section id="creatives">
   <p class="eyebrow">CREATIVE REFERENCES</p>
   <h2>유아용품 레퍼런스 제작 예시</h2>
+  <div id="baby-creative-case">
+    <h3>유모차 배너 사례 · 클릭률에서 구매 전환까지</h3>
+    <div class="baby-case-layout">
+      <figure class="creative-card">
+        <a href="assets/folding-stroller.webp" aria-label="한 손 폴딩 유모차 이미지 크게 보기">
+          <img src="assets/folding-stroller.webp" width="1254" height="1254" loading="lazy" alt="한 손 폴딩 유모차 광고 소재">
+        </a>
+        <figcaption><h3>한 손 폴딩 유모차</h3><p>아이를 안은 상태에서 접어야 하는 상황에 초점</p></figcaption>
+      </figure>
+      <dl class="da-risks">
+        <div><dt>배너 · 클릭률(CTR)</dt><dd>“한 손엔 아이를 안고 유모차 접어야 할 때”로 보호자가 겪는 상황을 먼저 보여줬습니다. ‘한 손 폴딩’을 크게 배치하고 ‘접는 모습 보기’로 제품 작동을 확인하도록 유도했습니다.</dd></div>
+        <div><dt>상세페이지 · 구매 전환율</dt><dd>클릭 후에는 핸들 버튼을 눌러 한 손으로 접고 세워두는 모습을 먼저 보여주는 흐름을 제안합니다. 이어 접었을 때 크기와 무게를 확인할 수 있게 구성합니다.</dd></div>
+        <div><dt>클릭률은 높은데 구매가 적다면</dt><dd>배너에서 약속한 폴딩 시연이 상세페이지 첫 화면에 보이는지 확인합니다. 장바구니 담기부터 결제까지 이탈 구간도 함께 살펴 개선할 위치를 정합니다.</dd></div>
+      </dl>
+    </div>
+  </div>
   <div class="creative-grid">
       <figure class="creative-card">
         <a href="assets/rabbit-blanket.webp" aria-label="토끼 거즈 블랭킷 이미지 크게 보기">
@@ -138,12 +162,6 @@
           <img src="assets/feeding-bottle.webp" width="1254" height="1254" loading="lazy" alt="큰 눈금 젖병 광고 소재">
         </a>
         <figcaption><h3>큰 눈금 젖병</h3><p>새벽 수유 상황과 눈금의 가독성 강조</p></figcaption>
-      </figure>
-      <figure class="creative-card">
-        <a href="assets/folding-stroller.webp" aria-label="한 손 폴딩 유모차 이미지 크게 보기">
-          <img src="assets/folding-stroller.webp" width="1254" height="1254" loading="lazy" alt="한 손 폴딩 유모차 광고 소재">
-        </a>
-        <figcaption><h3>한 손 폴딩 유모차</h3><p>아이를 안은 상태에서 접어야 하는 상황에 초점</p></figcaption>
       </figure>
       <figure class="creative-card creative-wide">
         <a href="assets/kidswear-sale.webp" aria-label="아동복 블랙프라이데이 이미지 크게 보기">
